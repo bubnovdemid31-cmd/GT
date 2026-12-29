@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0b">
+  <meta name="description" content="GT Import — подбор и доставка автомобилей из Японии, Южной Кореи и Китая во Владивосток и другие города России. Демонстрационная версия.">
+  <title>GT Import — авто из Азии под ключ</title>
+  <link rel="icon" href="assets/GtLogo.jpg">
+  <link rel="preload" as="image" href="assets/m4.webp">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></symbol>
+<symbol id="i-plane" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M21.87 3.27c-.36-.3-.89-.32-1.6-.05L1.86 10.36c-1.4.54-1.4 1.33-.27 1.69l4.7 1.47L17.1 6.7c.51-.3.91-.14.57.17l-8.76 7.9-.33 4.77c.48 0 .69-.23.95-.48l2.27-2.21 4.73 3.49c.87.48 1.51.23 1.73-.81l3.79-14.84c.15-.63.08-1.16-.18-1.42Z"/></symbol>
+<symbol id="i-max" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12.15 1.17C5.97 1.17 1.4 5.59 1.4 11.61c0 2.45.57 4.14 1.12 5.62.39 1.05.59 1.82.25 3.41-.25 1.2.69 1.67 1.46 1.54 1.48-.24 2.48-.71 3.28-1.34a10.58 10.58 0 0 0 4.72 1.03c6.01 0 10.53-4.34 10.53-10.2 0-5.82-4.6-10.5-10.61-10.5Zm.01 5.1c3.01 0 5.4 2.46 5.4 5.42 0 3-2.48 5.4-5.43 5.4-1.41 0-2.56-.55-3.52-1.4-.69.44-1.45.84-2.34.95.56-1.33.33-2.27.22-3.41-.41-4.16 2-6.96 5.67-6.96Z"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16" />
+  <path d="M4 12h16" />
+  <path d="M4 19h16" /></symbol>
+<symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18" />
+  <path d="m6 6 12 12" /></symbol>
+<symbol id="i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10" />
+  <path d="M7 17 17 7" /></symbol>
+<symbol id="i-calculator" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="20" x="4" y="2" rx="2" />
+  <line x1="8" x2="16" y1="6" y2="6" />
+  <line x1="16" x2="16" y1="14" y2="18" />
+  <path d="M16 10h.01" />
+  <path d="M12 10h.01" />
+  <path d="M8 10h.01" />
+  <path d="M12 14h.01" />
+  <path d="M8 14h.01" />
+  <path d="M12 18h.01" />
+  <path d="M8 18h.01" /></symbol>
+<symbol id="i-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7" />
+  <path d="M19 12H5" /></symbol>
+<symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" /></symbol>
+<symbol id="i-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6" /></symbol>
+<symbol id="i-messages-square" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+  <path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1" /></symbol>
+<symbol id="i-search-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m8 11 2 2 4-4" />
+  <circle cx="11" cy="11" r="8" />
+  <path d="m21 21-4.3-4.3" /></symbol>
+<symbol id="i-ship" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v2" />
+  <path d="M12 9.189V13" />
+  <path d="M19 12V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6" />
+  <path d="M19.38 19A11.6 11.6 0 0 0 21 13l-8.188-3.639a2 2 0 0 0-1.624 0L3 13.001a11.6 11.6 0 0 0 2.81 7.76" />
+  <path d="M2 20c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" /></symbol>
+<symbol id="i-key-round" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" />
+  <circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /></symbol>
+<symbol id="i-map-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" /></symbol>
+<symbol id="i-telegram" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></symbol>
+<symbol id="i-instagram" viewBox="0 0 24 24" fill="currentColor"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></symbol>
+<symbol id="i-vk" viewBox="0 0 24 24" fill="currentColor"><path d="m9.489.004.729-.003h3.564l.73.003.914.01.433.007.418.011.403.014.388.016.374.021.36.025.345.03.333.033c1.74.196 2.933.616 3.833 1.516.9.9 1.32 2.092 1.516 3.833l.034.333.029.346.025.36.02.373.025.588.012.41.013.644.009.915.004.98-.001 3.313-.003.73-.01.914-.007.433-.011.418-.014.403-.016.388-.021.374-.025.36-.03.345-.033.333c-.196 1.74-.616 2.933-1.516 3.833-.9.9-2.092 1.32-3.833 1.516l-.333.034-.346.029-.36.025-.373.02-.588.025-.41.012-.644.013-.915.009-.98.004-3.313-.001-.73-.003-.914-.01-.433-.007-.418-.011-.403-.014-.388-.016-.374-.021-.36-.025-.345-.03-.333-.033c-1.74-.196-2.933-.616-3.833-1.516-.9-.9-1.32-2.092-1.516-3.833l-.034-.333-.029-.346-.025-.36-.02-.373-.025-.588-.012-.41-.013-.644-.009-.915-.004-.98.001-3.313.003-.73.01-.914.007-.433.011-.418.014-.403.016-.388.021-.374.025-.36.03-.345.033-.333c.196-1.74.616-2.933 1.516-3.833.9-.9 2.092-1.32 3.833-1.516l.333-.034.346-.029.36-.025.373-.02.588-.025.41-.012.644-.013.915-.009ZM6.79 7.3H4.05c.13 6.24 3.25 9.99 8.72 9.99h.31v-3.57c2.01.2 3.53 1.67 4.14 3.57h2.84c-.78-2.84-2.83-4.41-4.11-5.01 1.28-.74 3.08-2.54 3.51-4.98h-2.58c-.56 1.98-2.22 3.78-3.8 3.95V7.3H10.5v6.92c-1.6-.4-3.62-2.34-3.71-6.92Z"/></symbol>
+<symbol id="i-youtube" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></symbol>
+<symbol id="i-map" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" />
+  <path d="M15 5.764v15" />
+  <path d="M9 3.236v15" /></symbol>
+<symbol id="i-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 7-7 7 7" />
+  <path d="M12 19V5" /></symbol>
+<symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></symbol>
+<symbol id="i-star" viewBox="0 0 24 24" fill="currentColor"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" /></symbol></svg>
+  <a href="#main" class="skip">Перейти к содержанию</a>
+  <header class="masthead">
+    <div class="wrap bar">
+      <a href="#top" class="logo" aria-label="GT Import, в начало"><img src="assets/GtLogo.jpg" alt="GT Import"></a>
+      <nav id="nav" aria-label="Навигация по странице">
+        <a href="#works">Примеры работ</a>
+        <a href="#calculator">Калькулятор</a>
+        <a href="#process">Как мы работаем</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="quick">
+        <a class="phone" href="tel:+79949910606"><svg class="icon i-phone" aria-hidden="true"><use href="#i-phone"/></svg><span>+7 994 991-06-06</span></a>
+        <a class="round header-chat" href="https://t.me/gt_import" target="_blank" rel="noopener noreferrer" aria-label="Написать в Telegram"><svg class="icon i-plane" aria-hidden="true"><use href="#i-plane"/></svg></a>
+        <a class="round header-chat max" href="https://max.ru/join/gg8Vex8qOBcExESmhqsRGzm2K6xtjk2VMRAC9p5qy6E" target="_blank" rel="noopener noreferrer" aria-label="GT Import в MAX"><svg class="icon i-max" aria-hidden="true"><use href="#i-max"/></svg></a>
+        <button id="menu" class="round" type="button" aria-label="Открыть меню" aria-controls="nav" aria-expanded="false"><svg class="icon i-menu" aria-hidden="true"><use href="#i-menu"/></svg><svg class="icon i-x" aria-hidden="true"><use href="#i-x"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-label="Автомобили из Азии" aria-roledescription="Карусель">
+      <div class="scenes">
+        <img class="scene current" src="assets/m4.webp" fetchpriority="high" alt="Серебристая BMW M4 Competition на набережной Владивостока">
+        <img class="scene" src="assets/harrier.webp" alt="Белый Toyota Harrier в японском порту" aria-hidden="true" fetchpriority="low">
+        <img class="scene" src="assets/zeekr.webp" alt="Серебристый Zeekr 001 у промышленного здания" aria-hidden="true" fetchpriority="low">
+      </div>
+      <div class="wrap stage">
+        <div class="intro">
+          <div class="origins">
+            <span><img src="assets/jp.svg" alt="">Япония</span>
+            <span><img src="assets/kr.svg" alt="">Корея</span>
+            <span><img src="assets/cn.svg" alt="">Китай</span>
+          </div>
+          <h1>Авто из Азии<br><span class="silver">под ключ</span></h1>
+          <p>Подберём, проверим и доставим автомобиль<br class="wide-break"> в ваш город. Все этапы фиксируем в договоре.</p>
+          <div class="hero-actions">
+            <button type="button" class="btn primary" data-apply>Оставить заявку <svg class="icon i-arrow-up-right" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></button>
+            <a class="btn secondary" href="#calculator"><svg class="icon i-calculator" aria-hidden="true"><use href="#i-calculator"/></svg>Калькулятор</a>
+          </div>
+        </div>
+        <div class="hero-controls">
+          <div class="slider-controls">
+            <button class="round" type="button" data-shift="-1" aria-label="Предыдущий автомобиль"><svg class="icon i-arrow-left" aria-hidden="true"><use href="#i-arrow-left"/></svg></button>
+            <button class="round" type="button" data-shift="1" aria-label="Следующий автомобиль"><svg class="icon i-arrow-right" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+            <div class="counter" aria-hidden="true"><span id="current">01</span><i></i>03</div>
+          </div>
+          <button type="button" class="model-link" id="featured" data-car="m4"><span aria-live="polite">BMW M4 Competition</span><svg class="icon i-arrow-up-right" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap block works" id="works">
+      <div class="heading">
+        <h2>Примеры работ</h2>
+        <div class="filters" role="group" aria-label="Страна покупки">
+          <button type="button" data-filter="all" aria-pressed="true">Все</button>
+          <button type="button" data-filter="jp" aria-pressed="false">Япония</button>
+          <button type="button" data-filter="kr" aria-pressed="false">Корея</button>
+          <button type="button" data-filter="cn" aria-pressed="false">Китай</button>
+        </div>
+      </div>
+      <div class="cars" id="cars" aria-live="polite"></div>
+      <div class="works-foot">
+        <span class="note">Автомобили и цены приведены для примера.</span>
+        <button type="button" class="more" id="more" aria-controls="cars" aria-expanded="false"><span>Показать ещё</span><svg class="icon i-chevron-down" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+      </div>
+    </section>
+
+    <section class="wrap block" id="calculator">
+      <div class="heading"><h2>Калькулятор стоимости</h2></div>
+      <div class="calc panel">
+        <div class="parameters">
+          <fieldset>
+            <legend>Страна покупки</legend>
+            <div class="countries">
+              <label><input type="radio" name="origin" value="jp" checked><span><img src="assets/jp.svg" alt="">Япония</span></label>
+              <label><input type="radio" name="origin" value="kr"><span><img src="assets/kr.svg" alt="">Корея</span></label>
+              <label><input type="radio" name="origin" value="cn"><span><img src="assets/cn.svg" alt="">Китай</span></label>
+            </div>
+          </fieldset>
+          <div class="price">
+            <div><label for="price">Цена автомобиля за рубежом</label><output id="value" for="price">1 500 000 ₽</output></div>
+            <input id="price" type="range" min="500000" max="10000000" step="50000" value="1500000">
+            <div class="ends"><span>500 тыс. ₽</span><span>10 млн ₽</span></div>
+          </div>
+          <label class="field" for="city">Город доставки
+            <span class="select"><select id="city">
+              <option value="0">Владивосток</option><option value="35000">Хабаровск</option>
+              <option value="85000">Иркутск</option><option value="110000">Новосибирск</option>
+              <option value="135000">Екатеринбург</option><option value="160000">Москва</option>
+              <option value="175000">Санкт-Петербург</option>
+            </select><svg class="icon i-chevron-down" aria-hidden="true"><use href="#i-chevron-down"/></svg></span>
+          </label>
+        </div>
+        <div class="estimate">
+          <p>Ориентировочная стоимость под ключ</p>
+          <output id="total" class="silver" aria-live="polite"></output>
+          <dl>
+            <div><dt>Автомобиль</dt><dd id="base"></dd></div>
+            <div><dt>Доставка</dt><dd id="logistics"></dd></div>
+            <div><dt>Пошлины и оформление</dt><dd id="customs"></dd></div>
+            <div><dt>Услуги GT Import</dt><dd id="fee"></dd></div>
+          </dl>
+          <button type="button" class="btn primary" data-apply="calc">Запросить точный расчёт <svg class="icon i-arrow-up-right" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></button>
+        </div>
+      </div>
+      <p class="note calc-disclaimer">Демо-расчёт по условным тарифам. Итог зависит от характеристик автомобиля, маршрута и курса валют.</p>
+    </section>
+
+    <section class="wrap block" id="process">
+      <div class="heading"><h2>Как мы работаем</h2></div>
+      <ol class="steps">
+        <li><div><svg class="icon i-messages-square" aria-hidden="true"><use href="#i-messages-square"/></svg><span>01</span></div><h3>Заявка и договор</h3><p>Обсуждаем модель, бюджет и сроки. Согласуем условия и заключаем договор.</p></li>
+        <li><div><svg class="icon i-search-check" aria-hidden="true"><use href="#i-search-check"/></svg><span>02</span></div><h3>Подбор и проверка</h3><p>Проверяем историю и состояние авто. Присылаем фото, отчёт и расчёт расходов.</p></li>
+        <li><div><svg class="icon i-ship" aria-hidden="true"><use href="#i-ship"/></svg><span>03</span></div><h3>Выкуп и доставка</h3><p>С вашего согласия выкупаем автомобиль, везём во Владивосток и оформляем на таможне.</p></li>
+        <li><div><svg class="icon i-key-round" aria-hidden="true"><use href="#i-key-round"/></svg><span>04</span></div><h3>Передача ключей</h3><p>Передаём авто с документами во Владивостоке или отправляем автовозом в ваш город.</p></li>
+      </ol>
+    </section>
+
+    <section class="wrap block" id="reviews">
+      <div class="heading">
+        <h2>Отзывы клиентов</h2>
+        <div class="slider-controls">
+          <button type="button" class="round" data-review="-1" aria-label="Предыдущий отзыв"><svg class="icon i-arrow-left" aria-hidden="true"><use href="#i-arrow-left"/></svg></button>
+          <button type="button" class="round" data-review="1" aria-label="Следующий отзыв"><svg class="icon i-arrow-right" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+        </div>
+      </div>
+      <div class="reviews" aria-live="polite"></div>
+      <div class="works-foot">
+        <span class="note">Отзывы написаны для демонстрации.</span>
+        <a class="more" href="https://2gis.ru/vladivostok/geo/70000001116790324" target="_blank" rel="noopener noreferrer">Открыть 2ГИС <svg class="icon i-arrow-up-right" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+      </div>
+    </section>
+
+    <section class="contacts" id="contacts">
+      <div class="wrap contact-grid">
+        <div class="contact-info">
+          <h2>Свяжитесь с нами</h2>
+          <p>Расскажите, какой автомобиль ищете.<br> Подберём варианты под ваш бюджет.</p>
+          <a class="silver" href="tel:+79949910606">+7 994 991-06-06</a>
+          <div class="address"><svg class="icon i-map-pin" aria-hidden="true"><use href="#i-map-pin"/></svg>Владивосток</div>
+          <div class="networks" aria-label="Социальные сети и карты">
+            <a href="https://t.me/gt_import" target="_blank" rel="noopener noreferrer"><svg class="icon i-telegram" aria-hidden="true"><use href="#i-telegram"/></svg>Telegram</a>
+            <a href="https://www.instagram.com/gt_import.vl?igsh=MWY2MWs1NDY5a2F6aQ==" target="_blank" rel="noopener noreferrer"><svg class="icon i-instagram" aria-hidden="true"><use href="#i-instagram"/></svg>Instagram</a>
+            <a href="https://max.ru/join/gg8Vex8qOBcExESmhqsRGzm2K6xtjk2VMRAC9p5qy6E" target="_blank" rel="noopener noreferrer"><svg class="icon i-max" aria-hidden="true"><use href="#i-max"/></svg>MAX</a>
+            <a href="https://vk.ru/gtimport125" target="_blank" rel="noopener noreferrer"><svg class="icon i-vk" aria-hidden="true"><use href="#i-vk"/></svg>ВКонтакте</a>
+            <a href="https://youtube.com/@gt_importvl?si=IosyI8mEH62xbQUp" target="_blank" rel="noopener noreferrer"><svg class="icon i-youtube" aria-hidden="true"><use href="#i-youtube"/></svg>YouTube</a>
+            <a href="https://2gis.ru/vladivostok/geo/70000001116790324" target="_blank" rel="noopener noreferrer"><svg class="icon i-map" aria-hidden="true"><use href="#i-map"/></svg>2ГИС</a>
+            <a href="https://yandex.ru/maps/org/gt_import/187449316736/?ll=131.924651%2C43.140045&amp;z=16.69" target="_blank" rel="noopener noreferrer"><svg class="icon i-map-pin" aria-hidden="true"><use href="#i-map-pin"/></svg>Яндекс Карты</a>
+          </div>
+        </div>
+        <div class="panel form-panel" id="inline"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <a class="logo" href="#top" aria-label="GT Import, в начало"><img src="assets/GtLogo.jpg" alt="GT Import"></a>
+      <span>© GT Import · Демоверсия</span>
+      <a href="#top" class="more">Наверх <svg class="icon i-arrow-up" aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
+    </div>
+  </footer>
+
+  <dialog id="details" aria-labelledby="car-title">
+    <button class="round close" aria-label="Закрыть" type="button"><svg class="icon i-x" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <img id="car-image" alt="">
+    <div class="detail-body">
+      <div class="detail-meta"></div>
+      <h2 id="car-title"></h2>
+      <p id="car-info"></p>
+      <dl id="specs"></dl>
+      <button class="btn primary" type="button" id="similar">Подобрать похожий <svg class="icon i-arrow-up-right" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></button>
+      <p class="note">Демонстрационный пример</p>
+    </div>
+  </dialog>
+  <dialog id="application" aria-labelledby="application-title">
+    <button class="round close" aria-label="Закрыть" type="button"><svg class="icon i-x" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <div class="form-panel" id="modal"></div>
+  </dialog>
+
+  <template id="lead">
+    <form novalidate>
+      <h3>Оставить заявку</h3>
+      <div class="summary" hidden></div>
+      <label class="field">Ваше имя
+        <input name="name" autocomplete="given-name" placeholder="Например, Алексей" maxlength="60" required>
+        <span class="error"></span>
+      </label>
+      <label class="field">Телефон
+        <input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" maxlength="22" required>
+        <span class="error"></span>
+      </label>
+      <label class="field">Автомобиль или пожелания
+        <textarea name="comment" rows="2" maxlength="400" placeholder="Марка, модель, бюджет (необязательно)"></textarea>
+      </label>
+      <button class="btn primary" type="submit">Оставить заявку <svg class="icon i-arrow-up-right" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></button>
+      <p class="note">Демоверсия. Заявка сохранится в этой вкладке. На следующем шаге её можно отправить в Telegram.</p>
+      <button type="button" class="view-last" hidden>Посмотреть последнюю заявку</button>
+    </form>
+    <section class="done" hidden>
+      <div class="done-icon"><svg class="icon i-check" aria-hidden="true"><use href="#i-check"/></svg></div>
+      <h3 tabindex="-1">Заявка сохранена</h3>
+      <p></p>
+      <details class="draft"><summary>Текст заявки</summary><textarea readonly aria-label="Текст заявки" rows="5"></textarea></details>
+      <a class="btn primary" target="_blank" rel="noopener noreferrer"><svg class="icon i-plane" aria-hidden="true"><use href="#i-plane"/></svg>Открыть Telegram</a>
+      <button type="button" class="btn secondary again">Новая заявка</button>
+      <button type="button" class="remove">Удалить сохранённую заявку</button>
+    </section>
+  </template>
+</body>
+</html>
